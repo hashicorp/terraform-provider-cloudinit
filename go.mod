@@ -1,6 +1,6 @@
 module github.com/hashicorp/terraform-provider-cloudinit
 
-go 1.26.8
+go 1.26.12
 
 require (
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
